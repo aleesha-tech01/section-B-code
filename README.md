@@ -100,7 +100,8 @@ console.log(newUser);
 ```
 ## OUTPUT:
 
-<img width="749" height="558" alt="Screenshot 2026-06-14 121556" src="https://github.com/user-attachments/assets/6aadd308-e2f9-46b7-8870-98aa4dd72f90" />
+<img width="795" height="801" alt="Screenshot 2026-06-14 124641" src="https://github.com/user-attachments/assets/9e63c3d5-4b1d-498b-9e9d-dbbaa4aa1435" />
+
 
 # B2:
 ## code:
@@ -170,9 +171,13 @@ console.log(typeAnalyser(''));
 // NOTE: Boolean('') is FALSE! Empty string is falsy!
 ```
 ## OUtPUT:
+<img width="411" height="644" alt="Screenshot 2026-06-14 125442" src="https://github.com/user-attachments/assets/cf0f1bdf-81a5-488a-9e10-c4010e2ca8b0" />
 
-<img width="298" height="589" alt="Screenshot 2026-06-14 122113" src="https://github.com/user-attachments/assets/afba7819-933a-4fb5-8304-c49be2fb695d" />
+<img width="360" height="603" alt="Screenshot 2026-06-14 125557" src="https://github.com/user-attachments/assets/76602b42-278f-4bae-b939-d0dc2abda316" />
 
+<img width="484" height="636" alt="Screenshot 2026-06-14 125638" src="https://github.com/user-attachments/assets/1b5a8fa0-c14f-40ab-94d5-504581813b9b" />
+
+<img width="598" height="717" alt="Screenshot 2026-06-14 125724" src="https://github.com/user-attachments/assets/b832cf73-ffcd-468c-bdd4-1936ab227bed" />
 
 # B3:
 ## code:
